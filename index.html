@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ソファーベッドの組み立て・セッティング手順をご案内する宿泊ゲスト向けWebマニュアル（日・英・韓・簡体字・繁体字対応）">
+  <title data-i18n="meta.title">ソファーベッド組み立てガイド | Sofa Bed Setup Guide</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23222528'/%3E%3Cg fill='none' stroke='%23FCFBF8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 15v-3a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3'/%3E%3Cpath d='M6 15h20v5a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-5Z'/%3E%3Cpath d='M9 22v2M23 22v2'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+KR:wght@600&family=Noto+Serif+SC:wght@600&family=Noto+Serif+TC:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-bar" id="scrollProgress"></div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 11V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4"/>
+            <path d="M2 11h20v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5Z"/>
+            <path d="M5 18v2"/>
+            <path d="M19 18v2"/>
+          </svg>
+        </span>
+        <span class="brand-text" data-i18n="header.brand">ROOM GUIDE</span>
+      </a>
+
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn is-active" data-lang="ja" aria-label="日本語" aria-pressed="true">日本語</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+        <button type="button" class="lang-btn" data-lang="ko" aria-label="한국어" aria-pressed="false">한국어</button>
+        <button type="button" class="lang-btn" data-lang="zh-CN" aria-label="简体中文" aria-pressed="false">简体<span class="lang-ext">中文</span></button>
+        <button type="button" class="lang-btn" data-lang="zh-TW" aria-label="繁體中文" aria-pressed="false">繁體<span class="lang-ext">中文</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="page-wrap">
+    <!-- Hero Section -->
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero.eyebrow">GUEST MANUAL — SOFA BED</p>
+        <h1 class="hero-title" data-i18n="hero.title">ソファーベッドの<br class="sp-only">組み立てガイド</h1>
+        <p class="hero-lead" data-i18n="hero.lead">
+          ソファーからダブルサイズのベッドへ、工具なしで簡単に広げられます。テレビ下の布団セットを使って、快適なベッドを準備しましょう。
+        </p>
+
+        <dl class="quick-specs" aria-label="Overview">
+          <div class="spec-item">
+            <dt data-i18n="spec.timeLabel">所要時間</dt>
+            <dd data-i18n="spec.timeVal">約 3〜5 分</dd>
+          </div>
+          <div class="spec-item">
+            <dt data-i18n="spec.peopleLabel">推奨人数</dt>
+            <dd data-i18n="spec.peopleVal">1〜2 名</dd>
+          </div>
+          <div class="spec-item">
+            <dt data-i18n="spec.toolsLabel">工具</dt>
+            <dd data-i18n="spec.toolsVal">不要</dd>
+          </div>
+        </dl>
+      </div>
+
+      <!-- Before / After Visual Comparison -->
+      <div class="compare-card" aria-label="Before and After comparison">
+        <figure class="compare-item">
+          <button type="button" class="zoom-trigger" data-zoom-src="images/sofa-before.jpg" data-zoom-caption-key="cap.before">
+            <img src="images/sofa-before.jpg" alt="ソファー状態のダークグレー3人掛けソファー" data-i18n-alt="alt.sofaBefore" loading="eager">
+            <span class="compare-badge is-before" data-i18n="compare.before">BEFORE · ソファー</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+            </span>
+          </button>
+        </figure>
+
+        <div class="compare-arrow" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"/>
+            <path d="m13 6 6 6-6 6"/>
+          </svg>
+        </div>
+
+        <figure class="compare-item">
+          <button type="button" class="zoom-trigger" data-zoom-src="images/bed-after.jpg" data-zoom-caption-key="cap.after">
+            <img src="images/bed-after.jpg" alt="シーツと掛け布団、枕をセットしたベッド完成状態" data-i18n-alt="alt.bedAfter" loading="eager">
+            <span class="compare-badge is-after" data-i18n="compare.after">AFTER · ベッド完成</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+            </span>
+          </button>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Quick Step Jump Bar -->
+    <nav class="step-nav" aria-label="Step navigation">
+      <a href="#step-1" class="step-pill is-current" data-step-target="step-1">
+        <span class="pill-num">01</span>
+        <span class="pill-label" data-i18n="nav.s1">準備</span>
+      </a>
+      <a href="#step-2" class="step-pill" data-step-target="step-2">
+        <span class="pill-num">02</span>
+        <span class="pill-label" data-i18n="nav.s2">引出し</span>
+      </a>
+      <a href="#step-3" class="step-pill" data-step-target="step-3">
+        <span class="pill-num">03</span>
+        <span class="pill-label" data-i18n="nav.s3">展開</span>
+      </a>
+      <a href="#step-4" class="step-pill" data-step-target="step-4">
+        <span class="pill-num">04</span>
+        <span class="pill-label" data-i18n="nav.s4">布団</span>
+      </a>
+      <a href="#step-5" class="step-pill" data-step-target="step-5">
+        <span class="pill-num">05</span>
+        <span class="pill-label" data-i18n="nav.s5">完成</span>
+      </a>
+    </nav>
+
+    <!-- Steps List -->
+    <section class="steps-section" aria-label="Assembly steps">
+      <div class="section-head reveal">
+        <span class="section-kicker" data-i18n="steps.kicker">STEP BY STEP</span>
+        <h2 class="section-title" data-i18n="steps.heading">組み立て手順（全5ステップ）</h2>
+        <p class="section-note" data-i18n="steps.tapHint">写真・図解はタップすると拡大してご覧いただけます。</p>
+      </div>
+
+      <ol class="step-list">
+        <!-- STEP 1 -->
+        <li id="step-1" class="step-card reveal">
+          <div class="step-header">
+            <span class="step-number" aria-hidden="true">01</span>
+            <div class="step-title-group">
+              <span class="step-tag" data-i18n="s1.tag">STEP 1 · 準備</span>
+              <h3 class="step-title" data-i18n="s1.title">クッションを外し、周囲のスペースを確保する</h3>
+            </div>
+          </div>
+
+          <div class="step-body">
+            <figure class="step-media">
+              <button type="button" class="zoom-trigger" data-zoom-src="images/sofa-before.jpg" data-zoom-caption-key="cap.s1">
+                <img src="images/sofa-before.jpg" alt="クッションが乗った状態のソファー" data-i18n-alt="alt.s1" loading="lazy">
+                <span class="media-chip" data-i18n="chip.photo">実写写真</span>
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+                </span>
+              </button>
+            </figure>
+
+            <div class="step-content">
+              <ul class="action-list">
+                <li data-i18n="s1.p1">ソファーの上にあるクッション（背もたれクッション×3、柄クッション×2、黒クッション×2）をすべて外し、ダイニングチェアや邪魔にならない場所へよけます。</li>
+                <li data-i18n="s1.p2">手前にある木製の丸テーブルを移動し、ソファーの前方に座面を引き出すスペースを十分に確保します。</li>
+              </ul>
+
+              <div class="callout is-tip">
+                <span class="callout-badge" data-i18n="label.point">POINT</span>
+                <p data-i18n="s1.tip">周囲のテレビ・観葉植物・掃除機などに接触しないようスペースを確認してください。必要に応じて、ソファー本体の向きや位置を少し調整してから広げるとスムーズです。</p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- STEP 2 -->
+        <li id="step-2" class="step-card reveal">
+          <div class="step-header">
+            <span class="step-number" aria-hidden="true">02</span>
+            <div class="step-title-group">
+              <span class="step-tag" data-i18n="s2.tag">STEP 2 · 座面の操作</span>
+              <h3 class="step-title" data-i18n="s2.title">座面を少し持ち上げながら、手前へ引き出す</h3>
+            </div>
+          </div>
+
+          <div class="step-body">
+            <figure class="step-media is-diagram">
+              <button type="button" class="zoom-trigger" data-zoom-src="images/illust-pull-seat.png" data-zoom-caption-key="cap.s2">
+                <img src="images/illust-pull-seat.png" alt="座面を少し持ち上げて手前に引き出す手順の図解" data-i18n-alt="alt.s2" loading="lazy">
+                <span class="media-chip is-accent" data-i18n="chip.diagram">手順図解</span>
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+                </span>
+              </button>
+            </figure>
+
+            <div class="step-content">
+              <ul class="action-list">
+                <li data-i18n="s2.p1">座面の手前側（中央付近）の下に両手をかけ、<strong>数センチほど軽く持ち上げながら</strong>まっすぐ手前へ引き出します。</li>
+                <li data-i18n="s2.p2">奥の収納・フレーム部分が見える位置（ストッパーが止まる位置）まで、しっかり引き切ります。</li>
+              </ul>
+
+              <div class="callout is-caution">
+                <span class="callout-badge" data-i18n="label.caution">CAUTION</span>
+                <p data-i18n="s2.caution">下部フレームの隙間に指や足を挟まないようご注意ください。フローリングの傷つきを防ぐため、引きずらず軽く持ち上げながら動かしてください。</p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- STEP 3 -->
+        <li id="step-3" class="step-card reveal">
+          <div class="step-header">
+            <span class="step-number" aria-hidden="true">03</span>
+            <div class="step-title-group">
+              <span class="step-tag" data-i18n="s3.tag">STEP 3 · 背もたれの展開</span>
+              <h3 class="step-title" data-i18n="s3.title">背もたれを前へ倒してフラットにする</h3>
+            </div>
+          </div>
+
+          <div class="step-body is-dual">
+            <div class="dual-media">
+              <figure class="step-media is-diagram">
+                <button type="button" class="zoom-trigger" data-zoom-src="images/illust-fold-back.png" data-zoom-caption-key="cap.s3Diagram">
+                  <img src="images/illust-fold-back.png" alt="背もたれを前方に倒してフラットにする手順の図解" data-i18n-alt="alt.s3Diagram" loading="lazy">
+                  <span class="media-chip is-accent" data-i18n="chip.diagram">手順図解</span>
+                  <span class="zoom-hint" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+                  </span>
+                </button>
+              </figure>
+
+              <figure class="step-media">
+                <button type="button" class="zoom-trigger" data-zoom-src="images/bed-frame.jpg" data-zoom-caption-key="cap.s3Photo">
+                  <img src="images/bed-frame.jpg" alt="フラットに展開されたダークグレーのソファーベッド本体" data-i18n-alt="alt.s3Photo" loading="lazy">
+                  <span class="media-chip" data-i18n="chip.afterOpen">展開後の状態</span>
+                  <span class="zoom-hint" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+                  </span>
+                </button>
+              </figure>
+            </div>
+
+            <div class="step-content">
+              <ul class="action-list">
+                <li data-i18n="s3.p1">背もたれの上部を持ち、座面を引き出して空いたスペースへ向かって<strong>前方へゆっくり倒します</strong>。</li>
+                <li data-i18n="s3.p2">座面と背もたれが水平に並び、写真のようにフラットなベッド面になれば本体の展開は完了です。</li>
+              </ul>
+
+              <div class="callout is-caution">
+                <span class="callout-badge" data-i18n="label.caution">CAUTION</span>
+                <p data-i18n="s3.caution">背もたれを倒す際、中央の合わせ目や金具（ヒンジ）部分に手を挟まないよう、背もたれの上端を持ってゆっくり下ろしてください。</p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- STEP 4 -->
+        <li id="step-4" class="step-card reveal">
+          <div class="step-header">
+            <span class="step-number" aria-hidden="true">04</span>
+            <div class="step-title-group">
+              <span class="step-tag" data-i18n="s4.tag">STEP 4 · 寝具の用意</span>
+              <h3 class="step-title" data-i18n="s4.title">テレビ下の布団セットを取り出して敷く</h3>
+            </div>
+          </div>
+
+          <div class="step-body">
+            <figure class="step-media">
+              <button type="button" class="zoom-trigger" data-zoom-src="images/bedding-set.jpg" data-zoom-caption-key="cap.s4">
+                <img src="images/bedding-set.jpg" alt="テレビ下に折りたたんで用意された敷きパッド・掛け布団・枕のセット" data-i18n-alt="alt.s4" loading="lazy">
+                <span class="media-chip" data-i18n="chip.bedding">布団の置き場所</span>
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+                </span>
+              </button>
+            </figure>
+
+            <div class="step-content">
+              <ul class="action-list">
+                <li data-i18n="s4.p1">テレビの下に置かれている布団セット（敷きパッド・シーツ・掛け布団・枕）を取り出します。</li>
+                <li data-i18n="s4.p2">はじめに<strong>グレーの敷きパッドと白いシーツ</strong>を、ベッド面全体を覆うように広げます。</li>
+                <li data-i18n="s4.p3">続いて白い掛け布団をその上へきれいに広げます。</li>
+              </ul>
+
+              <div class="callout is-tip">
+                <span class="callout-badge" data-i18n="label.point">POINT</span>
+                <p data-i18n="s4.tip">敷きパッドでソファー中央の継ぎ目をしっかり覆うように敷くと、段差を感じにくく快適にお休みいただけます。</p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- STEP 5 -->
+        <li id="step-5" class="step-card is-final reveal">
+          <div class="step-header">
+            <span class="step-number" aria-hidden="true">05</span>
+            <div class="step-title-group">
+              <span class="step-tag is-done" data-i18n="s5.tag">STEP 5 · 完成</span>
+              <h3 class="step-title" data-i18n="s5.title">枕とクッションを並べてセッティング完了</h3>
+            </div>
+          </div>
+
+          <div class="step-body">
+            <figure class="step-media">
+              <button type="button" class="zoom-trigger" data-zoom-src="images/bed-after.jpg" data-zoom-caption-key="cap.s5">
+                <img src="images/bed-after.jpg" alt="完成したソファーベッド（壁側に背もたれクッション、白枕、黒クッション、柄クッションを配置）" data-i18n-alt="alt.s5" loading="lazy">
+                <span class="media-chip is-done" data-i18n="chip.complete">完成イメージ</span>
+                <span class="zoom-hint" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+                </span>
+              </button>
+            </figure>
+
+            <div class="step-content">
+              <ul class="action-list">
+                <li data-i18n="s5.p1">頭側（壁側）にソファーの背もたれクッションを2つ並べ、ヘッドボード代わりにしてから白い枕（2個）を置きます。</li>
+                <li data-i18n="s5.p2">お好みで黒クッションや柄クッションを添えれば完成です。どうぞゆっくりお休みください。</li>
+              </ul>
+
+              <div class="callout is-tip">
+                <span class="callout-badge" data-i18n="label.point">POINT</span>
+                <p data-i18n="s5.tip">使用しないクッションは、ダイニングチェアや壁際など通行の妨げにならない場所へ置いてご利用ください。</p>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Safety & Care Notices -->
+    <section class="safety-section reveal" aria-labelledby="safetyHeading">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="safety.kicker">SAFETY &amp; CARE</span>
+        <h2 id="safetyHeading" class="section-title" data-i18n="safety.heading">安全・ご利用上の注意</h2>
+      </div>
+
+      <div class="safety-grid">
+        <article class="safety-item">
+          <div class="safety-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+          </div>
+          <h3 data-i18n="safety.c1Title">指挟みにご注意ください</h3>
+          <p data-i18n="safety.c1Desc">座面の引き出しや背もたれの折りたたみ時は、フレームやヒンジの隙間に指を挟まないようゆっくり操作してください。お子様だけの操作はお控えください。</p>
+        </article>
+
+        <article class="safety-item">
+          <div class="safety-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>
+          </div>
+          <h3 data-i18n="safety.c2Title">周囲の家電・備品への接触注意</h3>
+          <p data-i18n="safety.c2Desc">壁掛けテレビ、観葉植物、掃除機、電源コードなどにぶつけないよう、十分なスペースを確保してから移動・展開してください。</p>
+        </article>
+
+        <article class="safety-item">
+          <div class="safety-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>
+          </div>
+          <h3 data-i18n="safety.c3Title">ベッド上での飛び跳ね禁止</h3>
+          <p data-i18n="safety.c3Desc">フレーム破損やケガの原因となるため、ソファーベッドの上で飛び跳ねたり、端の一点に強い負荷をかけたりしないでください。</p>
+        </article>
+
+        <article class="safety-item">
+          <div class="safety-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9Z"/><path d="M12 22c-4.97 0-9-4.03-9-9 4.97 0 9 4.03 9 9Z"/><path d="M12 13V2"/><path d="m8 6 4-4 4 4"/></svg>
+          </div>
+          <h3 data-i18n="safety.c4Title">寝具のお取り扱い</h3>
+          <p data-i18n="safety.c4Desc">快適なご滞在のため、ベッド上での飲食はお控えください。シーツやカバーを汚してしまった場合は、チェックアウト時にお知らせください。</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Collapsible Reverse Guide -->
+    <section class="reverse-section reveal" aria-label="Return to sofa instructions">
+      <details class="accordion" id="reverseAccordion">
+        <summary class="accordion-trigger">
+          <div class="accordion-title-wrap">
+            <span class="accordion-kicker" data-i18n="rev.kicker">OPTIONAL</span>
+            <span class="accordion-title" data-i18n="rev.title">ベッドからソファーへ戻す手順</span>
+          </div>
+          <span class="accordion-chevron" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </span>
+        </summary>
+        <div class="accordion-panel">
+          <ol class="reverse-steps">
+            <li data-i18n="rev.s1">枕・掛け布団・シーツ・敷きパッドをたたみ、テレビ下の元の場所へ戻します。</li>
+            <li data-i18n="rev.s2">フラットになっていた背もたれをゆっくり持ち上げ、垂直な状態まで起こします。</li>
+            <li data-i18n="rev.s3">座面の手前側を少し持ち上げながら奥へスライドさせ、元の位置へ収めます。</li>
+            <li data-i18n="rev.s4">背もたれクッション（3個）と柄・黒クッションを並べて、丸テーブルを戻せば完了です。</li>
+          </ol>
+          <p class="reverse-note" data-i18n="rev.note">※ チェックアウト時にソファーへ戻す必要はありません。</p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer.text">ご滞在を快適にお過ごしいただけますように。ご不明な点がございましたらホストまでお気軽にご連絡ください。</p>
+  </footer>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Image preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
